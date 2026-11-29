@@ -19,6 +19,7 @@ import type * as adminTasks from "../adminTasks.js";
 import type * as adminUsers from "../adminUsers.js";
 import type * as adminWallet from "../adminWallet.js";
 import type * as adminWithdrawals from "../adminWithdrawals.js";
+import type * as authRateLimit from "../authRateLimit.js";
 import type * as dailyActivities from "../dailyActivities.js";
 import type * as dailyLogin from "../dailyLogin.js";
 import type * as dailyPenalties from "../dailyPenalties.js";
@@ -53,6 +54,7 @@ declare const fullApi: ApiFromModules<{
   adminUsers: typeof adminUsers;
   adminWallet: typeof adminWallet;
   adminWithdrawals: typeof adminWithdrawals;
+  authRateLimit: typeof authRateLimit;
   dailyActivities: typeof dailyActivities;
   dailyLogin: typeof dailyLogin;
   dailyPenalties: typeof dailyPenalties;
