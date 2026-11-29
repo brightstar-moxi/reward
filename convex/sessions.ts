@@ -326,8 +326,12 @@ export const create = mutation({
 
     const now = Date.now();
 
-    const expiresAt =
-      now + 30 * 24 * 60 * 60 * 1000;
+    // const expiresAt =
+    //   now + 30 * 24 * 60 * 60 * 1000;
+
+    // Session expires after 6 hours.
+const expiresAt =
+  now + 6 * 60 * 60 * 1000;
 
     await ctx.db.insert("sessions", {
       userId: args.userId,
