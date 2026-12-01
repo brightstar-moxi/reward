@@ -367,9 +367,19 @@ export const getCurrentUser = query({
       return null;
     }
 
-    if (session.expiresAt < Date.now()) {
-      return null;
-    }
+    // if (session.expiresAt < Date.now()) {
+    //   return null;
+    // }
+
+    const SESSION_DURATION = 6 * 60 * 60 * 1000;
+
+const sessionExpired =
+  Date.now() >= session.expiresAt ||
+  Date.now() >= session.createdAt + SESSION_DURATION;
+
+if (sessionExpired) {
+  return null;
+}
 
     const user = await ctx.db.get(
       session.userId
