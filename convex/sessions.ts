@@ -333,6 +333,8 @@ export const create = mutation({
 const expiresAt =
   now + 6 * 60 * 60 * 1000;
 
+// const expiresAt = now + 60 * 1000;
+
     await ctx.db.insert("sessions", {
       userId: args.userId,
       tokenHash,

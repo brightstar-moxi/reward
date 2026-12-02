@@ -166,6 +166,7 @@ export async function POST(request: Request) {
 
 
       maxAge: 6 * 60 * 60,
+      // maxAge: 60,
     });
 
     return response;
