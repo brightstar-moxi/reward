@@ -31,15 +31,156 @@ const demoWithdrawals: Withdrawal[] = [
     id: 3,
     name: "David",
     amount: "₦10,000",
-    location: "Abuja",
+    location: "ogbomoso",
     time: "8 minutes ago",
   },
   {
     id: 4,
     name: "Sarah",
     amount: "₦15,000",
+    location: "Kaduna",
+    time: "25 minutes ago",
+  },
+  {
+    id: 5,
+    name: "Chinedu",
+    amount: "₦16,000",
+    location: "Ibadan",
+    time: "1 minutes ago",
+  },
+  {
+    id: 6,
+    name: "Deborah",
+    amount: "₦10,000",
+    location: "lagos",
+    time: "3 minutes ago",
+  },
+  {
+    id: 7,
+    name: "Zainub",
+    amount: "₦15,000",
+    location: "Saki",
+    time: "30 minutes ago",
+  },
+  {
+    id: 8,
+    name: "Bola",
+    amount: "₦30,000",
+    location: "Port Harcourt",
+    time: "Just now",
+  },
+  {
+    id: 9,
+    name: "Patrick",
+    amount: "₦20,000",
+    location: "Osogbo",
+    time: "1 minutes ago",
+  },
+  {
+    id: 10,
+    name: "Peter",
+    amount: "₦12,000",
+    location: "Ibadan",
+    time: "16 minutes ago",
+  },
+  {
+    id: 11,
+    name: "Ibrahim",
+    amount: "₦15,000",
+    location: "Abuja",
+    time: "3 minutes ago",
+  },
+  {
+    id: 12,
+    name: "Segun",
+    amount: "₦14,500",
     location: "Port Harcourt",
     time: "11 minutes ago",
+  },
+  {
+    id: 13,
+    name: "Asake",
+    amount: "₦15,000",
+    location: "Port Harcourt",
+    time: "11 minutes ago",
+  },
+  {
+    id: 14,
+    name: "Bolaji",
+    amount: "₦15,000",
+    location: "Lagos",
+    time: "7 minutes ago",
+  },
+  {
+    id: 15,
+    name: "Emmaunel",
+    amount: "₦10,500",
+    location: "Port Harcourt",
+    time: "14 minutes ago",
+  },
+  {
+    id: 16,
+    name: "Adeola",
+    amount: "₦16,400",
+    location: "Ado-Ekiti",
+    time: "20 minutes ago",
+  },
+  {
+    id: 17,
+    name: "Timilehin",
+    amount: "₦20,000",
+    location: "Ibadan",
+    time: "15 minutes ago",
+  },
+  {
+    id: 18,
+    name: "Mariam",
+    amount: "₦30,000",
+    location: "Abeokuta",
+    time: "3 minutes ago",
+  },
+  {
+    id: 19,
+    name: "Praise",
+    amount: "₦12,500",
+    location: "Oyo",
+    time: "7 minutes ago",
+  },
+
+  {
+    id: 20,
+    name: "Grace",
+    amount: "₦15,000",
+    location: "Ikirun",
+    time: "5 minutes ago",
+  },
+  {
+    id: 21,
+    name: "Collins",
+    amount: "₦10,000",
+    location: "Lagos",
+    time: "4 minutes ago",
+  },
+  {
+    id: 22,
+    name: "John",
+    amount: "₦20,000",
+    location: "Abuja",
+    time: "10 minutes ago",
+  },
+  {
+    id: 23,
+    name: "Ngozi",
+    amount: "₦15,500",
+    location: "Lagos",
+    time: "1 minutes ago",
+  },
+  {
+    id: 24,
+    name: "Amaka",
+    amount: "₦17,000",
+    location: "Ibadan",
+    time: "15 minutes ago",
   },
 ];
 
@@ -115,7 +256,7 @@ export default function WithdrawalNotification() {
       >
         {/* Demo indicator */}
         <div className="mb-3 text-[10px] font-semibold uppercase tracking-wider text-gray-400">
-          Demo notification
+          Notification
         </div>
 
         <button
